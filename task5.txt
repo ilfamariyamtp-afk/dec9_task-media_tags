@@ -1,0 +1,5 @@
+1. Captions: Shows spoken dialogue, sound effects, and speaker information.
+2. Subtitles: Translates spoken dialogue into another language.
+3. Descriptions: Describes visual actions for visually impaired viewers.
+
+Muted: The muted attribute is usually required with autoplay to allow videos to play automatically without sound.
